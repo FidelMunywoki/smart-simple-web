@@ -2,6 +2,8 @@
 import { useNavigate, Link } from 'react-router-dom';
 import { getOrders, getAnalytics } from '../services/api';
 
+
+// ✅ Dashboard with auth guard, analytics, and recent orders
 function Dashboard() {
   const [orders, setOrders] = useState([]);
   const [analytics, setAnalytics] = useState(null);
